@@ -22,13 +22,13 @@ Summary(sv.UTF-8):	Net::Telnet::Cisco Perlmodul
 Summary(uk.UTF-8):	Модуль для Perl Net::Telnet::Cisco
 Summary(zh_CN.UTF-8):	Net::Telnet::Cisco Perl 模块
 Name:		perl-Net-Telnet-Cisco
-Version:	1.10
-Release:	8
+Version:	1.12
+Release:	1
 # same as perl
 License:	GPL v1+ or Artistic
 Group:		Development/Languages/Perl
 Source0:	http://www.cpan.org/modules/by-module/%{pdir}/%{pdir}-%{pnam}-%{version}.tar.gz
-# Source0-md5:	a25845350be369cb8354e0ddc55708f9
+# Source0-md5:	185438139d1ff104bf471b2f437bb1dc
 URL:		http://search.cpan.org/dist/Net-Telnet-Cisco/
 BuildRequires:	perl-Net-Telnet
 BuildRequires:	perl-Term-ReadKey
